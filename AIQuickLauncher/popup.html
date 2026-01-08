@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quick Launcher</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h3>AI Quick Launcher</h3>
+        <textarea id="query" placeholder="Type your query here..." rows="4" autofocus></textarea>
+        
+        <div class="options">
+            <label class="checkbox-container">
+                <input type="checkbox" id="chk-perplexity">
+                <span class="checkmark"></span>
+                Perplexity
+            </label>
+            <label class="checkbox-container">
+                <input type="checkbox" id="chk-chatgpt">
+                <span class="checkmark"></span>
+                ChatGPT
+            </label>
+        </div>
+
+        <button id="btn-send">Send</button>
+        <div id="status"></div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
